@@ -1,9 +1,23 @@
-public class Add{
-	public static void main(String[] args) {
-		int a = 10;
-		int b = 20;
-		int c = a+b;
-		System.out.println("Addition of Two Numbers: "+(c));
-	}
-	
+import java.util.*;
+public class frequencycount
+{
+    public static void main (String[]] args)
+    {
+
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine().toLowerCase();
+        int freq[] = new int[26];
+        for (int i =0;i<s.length();i++)
+        {
+            char c = s.charAt(i);
+            if (c>='a' && c<= 'z') freq[c-'a']++;
+        }
+        for (int i=0;i<26;i++)
+        {
+            if (freq[i]>0)
+            {
+                System.out.println((char)(i+'a')+" ="+freq[i]);
+            }
+        }
+    }
 }
